@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "sqlime",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "developer",
+  "tags": ["developer", "sqlite", "sql", "playground"],
+  "suggestedName": "sqlime",
+  "name": {
+    "ja": "Sqlime",
+    "en": "Sqlime"
+  },
+  "description": {
+    "ja": "ブラウザ内の WebAssembly SQLite エンジンで SQL クエリを実行・デバッグ・共有できる軽量なプレイグラウンドです。",
+    "en": "A lightweight browser-based SQLite playground powered by WebAssembly for running, debugging, and sharing SQL queries."
+  },
+  "badge": {
+    "ja": "すぐ使える",
+    "en": "Ready"
+  },
+  "iconUrl": "img/apple-touch-icon.png"
+}
